@@ -201,7 +201,7 @@ export default function Privacy() {
           <p className="text-sm text-gray-700 leading-relaxed">
             If you have questions about this privacy policy, contact us via{' '}
             <a
-              href="https://kamunityconsulting.com"
+              href="https://kamunity-consulting-new.netlify.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-ku-teal hover:text-ku-teal-dark no-underline"

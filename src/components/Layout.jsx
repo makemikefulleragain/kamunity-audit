@@ -168,7 +168,7 @@ export default function Layout({ children }) {
           </div>
           <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
             <p className="text-xs text-white/40">
-              Built by <a href="https://kamunityconsulting.com" target="_blank" rel="noopener noreferrer" className="text-ku-teal-light hover:text-white no-underline transition-colors">Kamunity Consulting</a>, digital sovereignty for community organisations.
+              Built by <a href="https://kamunity-consulting-new.netlify.app/" target="_blank" rel="noopener noreferrer" className="text-ku-teal-light hover:text-white no-underline transition-colors">Kamunity Consulting</a>, digital sovereignty for community organisations.
             </p>
             <p className="text-xs text-white/30">Perth, Western Australia · 2026</p>
           </div>

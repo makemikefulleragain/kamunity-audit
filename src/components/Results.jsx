@@ -263,7 +263,7 @@ export default function Results({ answers }) {
       {/* Download PDF Report */}
       <div className="bg-white border border-gray-200 rounded-xl p-6 mb-10 text-center print:hidden">
         <h2 className="font-semibold text-ku-navy mb-2">Board-Ready Report</h2>
-        <p className="text-gray-500 text-sm mb-4">Download a formatted PDF to share with your board, funders, or team.</p>
+        <p className="text-gray-500 text-sm mb-4">Open a formatted report, then use your browser’s Print / Save as PDF to keep a copy for your board or team.</p>
         <button
           onClick={() => generatePDFReport(results, stage)}
           className="inline-flex items-center gap-2 px-6 py-3 bg-ku-navy text-white font-semibold rounded-xl hover:bg-gray-800 transition-colors cursor-pointer text-sm"
@@ -271,7 +271,7 @@ export default function Results({ answers }) {
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
           </svg>
-          Download PDF Report
+          Open printable report
         </button>
       </div>
 

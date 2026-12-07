@@ -9,11 +9,14 @@ test('printable report keeps personal scores and guidance without peer statistic
   const oldWindow = globalThis.window;
   const oldTimeout = globalThis.setTimeout;
   globalThis.window = {open: () => ({document:{write: s => {html = s;},close() {}},focus() {},print() {}})};
-  globalThis.setTimeout = () => 0;
+  let automaticPrint = false;
+  globalThis.setTimeout = () => { automaticPrint = true; return 0; };
   try {
     generatePDFReport(calculateScores({}), {name:'Fixture stage',summary:'Fixture summary',nextStep:'Review your data access.',color:'red'});
     assert.match(html, /Dimension Breakdown/);
     assert.match(html, /Recommended Next Steps/);
+    assert.match(html, /Print \/ Save as PDF/);
+    assert.equal(automaticPrint, false, 'Opening the report must leave the print action under the reader’s control');
     assert.match(html, /Review your data access/);
     assert.match(html, /not a comparison with other organisations/);
     assert.doesNotMatch(html, /How You Compare|percentile|vs Peers|<th[^>]*>Avg|aggregated patterns|Top 25%/i);

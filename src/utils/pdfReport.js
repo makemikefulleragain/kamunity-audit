@@ -30,7 +30,7 @@ export function generatePDFReport(results, stage) {
 <meta charset="utf-8">
 <title>Digital Sovereignty Report - ${date}</title>
 <style>
-  @media print { body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } }
+  @media print { body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; } .report-actions { display: none; } }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #1e293b; margin: 0; padding: 40px; line-height: 1.6; }
   .header { text-align: center; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 2px solid #0d9488; }
   .header h1 { font-size: 24px; color: #0f172a; margin: 0 0 4px; }
@@ -45,6 +45,10 @@ export function generatePDFReport(results, stage) {
 </style>
 </head>
 <body>
+  <div class="report-actions" style="margin-bottom:24px">
+    <button type="button" onclick="window.print()" style="padding:10px 18px;cursor:pointer">Print / Save as PDF</button>
+    <p style="font-size:13px;color:#475569">Use your browser’s print options to save a PDF or print this report.</p>
+  </div>
   <div class="header">
     <h1>Digital Sovereignty Report</h1>
     <p>Prepared by Kamunity Consulting &middot; ${date}</p>
@@ -87,7 +91,7 @@ export function generatePDFReport(results, stage) {
   </div>
 
   <div class="footer">
-    <p>Kamunity Consulting &middot; Digital Sovereignty for Community Organisations &middot; kamunityconsulting.com</p>
+    <p>Kamunity Consulting &middot; Digital Sovereignty for Community Organisations &middot; <a href="https://kamunity-consulting-new.netlify.app/">Mike Fuller / Consulting</a></p>
     <p>This report is for informational purposes only. It is not a compliance assessment or security audit.</p>
   </div>
 </body>
@@ -98,5 +102,4 @@ export function generatePDFReport(results, stage) {
   printWindow.document.write(html);
   printWindow.document.close();
   printWindow.focus();
-  setTimeout(() => printWindow.print(), 500);
 }

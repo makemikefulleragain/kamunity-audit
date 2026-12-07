@@ -119,7 +119,7 @@ export default function About() {
           {[
             { name: 'kamunity.ai', url: 'https://kamunity.ai', desc: 'AI tools and research for community organisations' },
             { name: 'kamunity.org', url: 'https://kamunity.org', desc: 'Community hub and resources' },
-            { name: 'kamunityconsulting.com', url: 'https://kamunityconsulting.com', desc: 'Consulting services for digital sovereignty' },
+            { name: 'Mike Fuller / Consulting', url: 'https://kamunity-consulting-new.netlify.app/', desc: 'Consulting services for digital sovereignty' },
           ].map((link) => (
             <a
               key={link.name}

@@ -69,7 +69,7 @@ Media Contact:
 Mike Featherstone
 ${BRAND}
 mike@kamunityconsulting.com
-https://kamunityconsulting.com
+https://kamunity-consulting-new.netlify.app/
 
 ###`;
 }
